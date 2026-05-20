@@ -1,0 +1,1 @@
+web: java -jar target/repair-service-0.0.1-SNAPSHOT.jar

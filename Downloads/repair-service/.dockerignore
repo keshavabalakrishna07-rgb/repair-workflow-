@@ -1,0 +1,8 @@
+target
+.git
+.idea
+.vscode
+.mvn
+*.log
+*.tmp
+node_modules
